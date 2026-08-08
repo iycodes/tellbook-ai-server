@@ -1,0 +1,75 @@
+- generic [ref=e2]:
+  - generic [ref=e11]:
+    - banner [ref=e12]:
+      - img "carbon-logo" [ref=e13]
+      - generic [ref=e14]:
+        - paragraph [ref=e15]: Are you a new customer?
+        - button "Open an Account" [ref=e16] [cursor=pointer]
+    - generic [ref=e17]:
+      - button [ref=e24] [cursor=pointer]:
+        - img [ref=e25]
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - heading "Welcome back!" [level=1] [ref=e33]
+          - paragraph [ref=e34]: Sign in to your Carbon Business account.
+        - generic [ref=e35]:
+          - paragraph [ref=e36]: Please check that you are visiting the correct URL
+          - generic [ref=e37]:
+            - img "lock-icon" [ref=e38]
+            - generic [ref=e39]: https://corporate.getcarbon.co
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - generic [ref=e44]:
+              - generic [ref=e46]: Email
+              - textbox "Email" [ref=e49]:
+                - /placeholder: aisha@getcarbon.co
+              - paragraph
+            - generic [ref=e50]:
+              - generic [ref=e52]: Password
+              - generic [ref=e53]:
+                - textbox "Password" [ref=e55]:
+                  - /placeholder: "********"
+                - img "show-password" [ref=e57] [cursor=pointer]
+              - paragraph
+            - generic [ref=e59] [cursor=pointer]:
+              - img "unchecked-icon" [ref=e60]
+              - paragraph [ref=e61]: Remember my email on this device
+            - paragraph [ref=e63]: "Warning: Don't tick this box if you are using a public or shared device"
+          - generic [ref=e64]:
+            - button "Log in" [ref=e65] [cursor=pointer]
+            - button "Forgot password?" [ref=e66] [cursor=pointer]:
+              - paragraph [ref=e67]: Forgot password?
+            - button "Need assistance, click here" [ref=e68] [cursor=pointer]:
+              - paragraph [ref=e69]: Need assistance, click here
+          - iframe [ref=e72]:
+            - generic [ref=f1e2]:
+              - generic [ref=f1e5]:
+                - link "Privacy" [ref=f1e6] [cursor=pointer]:
+                  - /url: https://www.google.com/intl/en/policies/privacy/
+                - text: "-"
+                - link "Terms" [ref=f1e7] [cursor=pointer]:
+                  - /url: https://www.google.com/intl/en/policies/terms/
+              - generic [ref=f1e8]:
+                - generic [ref=f1e9]:
+                  - text: protected by
+                  - strong [ref=f1e10]: reCAPTCHA
+                - generic [ref=f1e12]:
+                  - text: reCAPTCHA is changing its terms of service.
+                  - link "Take action." [ref=f1e13] [cursor=pointer]:
+                    - /url: https://google.com/recaptcha/admin/migrate
+                - generic [ref=f1e14]: "-"
+        - generic [ref=e73]:
+          - paragraph [ref=e74]: Available on
+          - generic [ref=e75]:
+            - link "Download on the AppStore" [ref=e76] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.carbon.business
+              - img "Download on the AppStore" [ref=e77]
+            - link "Download on the AppStore" [ref=e78] [cursor=pointer]:
+              - /url: https://apps.apple.com/app/apple-store/id6478011221
+              - img "Download on the AppStore" [ref=e79]
+    - contentinfo [ref=e80]:
+      - paragraph [ref=e82]: © 2026 Carbon is a financial service provided by Carbon Microfinance Bank (RC 1642222), licensed and regulated by the Central Bank of Nigeria (CBN). We empower individuals with credit, simple payments solutions, high-yield investment opportunities, and easy-to-use tools for personal financial management
+  - region "Notifications alt+T"
+  - button "Open chat" [ref=e84] [cursor=pointer]:
+    - img [ref=e85]
+    - img [ref=e87]
