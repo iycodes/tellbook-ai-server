@@ -21,4 +21,4 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
-replace booking/shared/ai_api => ../shared/ai_api
+replace booking/shared/ai_api => ../tellbook-server/shared/ai_api

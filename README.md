@@ -8,7 +8,7 @@ Go AI backend for the Booking application.
 - `chi` for routing
 - `llama.cpp` through OpenAI-compatible chat completions for self-hosted tasks
 - official OpenAI Go SDK and Responses API for hosted tasks
-- shared request and response contracts from `../shared/ai_api`
+- shared request and response contracts owned by `../tellbook-server/shared/ai_api`
 
 ## Current routes
 
@@ -31,10 +31,10 @@ This service imports `booking/shared/ai_api` via:
 
 ```go
 require booking/shared/ai_api v0.0.0
-replace booking/shared/ai_api => ../shared/ai_api
+replace booking/shared/ai_api => ../tellbook-server/shared/ai_api
 ```
 
-When a new AI endpoint is added, add or update the corresponding request and response struct in `../shared/ai_api` first, then wire the endpoint here.
+When a new AI endpoint is added, update the corresponding request and response struct in `../tellbook-server/shared/ai_api` first, then wire the endpoint here.
 
 ## Run
 
